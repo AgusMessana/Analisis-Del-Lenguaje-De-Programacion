@@ -1,0 +1,2 @@
+sepBy parsea cero o más ocurrencias de p, separadas por un separador sep, y devuelve la lista de resultados de p, descartando los separadores.
+symbol reconoce la cadena literal xs, ignorando los espacios en blanco que hay antes y después.
